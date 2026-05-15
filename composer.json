@@ -1,5 +1,5 @@
 {
-  "name": "example/laravel-monolithic-boilerplate",
+  "name": "example/laravel-php-monolithic-boilerplate",
   "description": "A Laravel modular monolith boilerplate with API routes, validation, services, repositories, tests, and Docker.",
   "type": "project",
   "license": "MIT",
