@@ -1,0 +1,25 @@
+### Root
+GET http://localhost:8000
+Accept: application/json
+
+### Health
+GET http://localhost:8000/health
+Accept: application/json
+
+### API Health
+GET http://localhost:8000/api/v1/health
+Accept: application/json
+
+### List users
+GET http://localhost:8000/api/v1/users
+Accept: application/json
+
+### Create user
+POST http://localhost:8000/api/v1/users
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "Ada Lovelace",
+  "email": "ada@example.com"
+}
